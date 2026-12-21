@@ -1,42 +1,43 @@
-# Où sont les casernes de pompiers de Londres ?
+# Where are London's fire stations?
 
-**En bref :** une carte interactive qui montre les **113 casernes** des pompiers de Londres (la *London Fire Brigade*, ou LFB). Les points bleus sont les 103 casernes en service. Les points rouges sont les **10 casernes fermées en 2014** pour faire des économies.
+**In short:** an interactive map of the **113 fire stations** of the London Fire Brigade (LFB). Blue dots are the 103 active stations. Red dots are the **10 stations closed in 2014** to save money.
 
-**[Ouvrir la carte](https://labarth3.github.io/LFB-Map/)**
+**[Open the map](https://labarth3.github.io/LFB-Map/)**
 
-## Comment lire la carte
+## How to read the map
 
-- **Cliquez sur un point** pour voir le nom de la caserne, son adresse et son arrondissement.
-- **Zoomez** avec la molette ou les boutons + et −.
-- **Le panneau en haut à droite** permet d'afficher ou de masquer les casernes en service et les casernes fermées.
+- **Click on a dot** to see the station's name, address and borough.
+- **Zoom** with the mouse wheel or the + and − buttons.
+- **The panel at the top right** shows or hides the active and closed stations.
 
-## Pourquoi cette carte ?
+## Why this map?
 
-Elle accompagne mon analyse des temps d'intervention des pompiers de Londres, [LFB Intelligence](https://github.com/Labarth3/lfb-intelligence). Les pompiers ont pour objectif d'arriver sur place en moins de 6 minutes, et l'analyse montre que **la distance jusqu'à la caserne la plus proche explique l'essentiel des retards**.
+It supports my analysis of London Fire Brigade response times, [LFB Intelligence](https://github.com/Labarth3/lfb-intelligence). The LFB aims to arrive at the scene within 6 minutes, and the analysis shows that **the distance to the nearest station explains most delays**.
 
-La carte rend ça visible :
+The map makes this visible:
 
-- **Au centre**, les casernes sont serrées les unes contre les autres.
-- **En périphérie**, elles sont plus espacées. Les camions y mettent en moyenne **48 secondes de plus** à arriver.
-- **Les casernes fermées en 2014** (Belsize, Bow, Clerkenwell, Downham, Kingsland, Knightsbridge, Silvertown, Southwark, Westminster, Woolwich) étaient pourtant parmi les plus rapides : 5,2 minutes en moyenne, contre 5,9 minutes pour celles restées ouvertes.
+- **In central London**, stations are packed close together.
+- **In outer London**, they are further apart. Fire engines take **48 seconds longer** on average to arrive there.
+- **The stations closed in 2014** (Belsize, Bow, Clerkenwell, Downham, Kingsland, Knightsbridge, Silvertown, Southwark, Westminster, Woolwich) were among the fastest: 5.2 minutes on average, against 5.9 minutes for those that stayed open.
 
-Pour voir les casernes superposées à la densité de population de chaque quartier, voir [LFB London Density Heatmap](https://github.com/Labarth3/LFB_London_Density_Heatmap).
+To see the stations on top of each borough's population density, see [LFB London Density Heatmap](https://github.com/Labarth3/LFB_London_Density_Heatmap).
 
-## Contenu du dépôt
+## Repository contents
 
-| Fichier | Contenu |
+| File | Contents |
 | --- | --- |
-| `index.html` | La carte. Il suffit de l'ouvrir dans un navigateur. |
-| `data/lfb_stations.csv` | La liste des 113 casernes (nom, adresse, arrondissement, coordonnées GPS, en service ou fermée), réutilisable dans Excel ou tout autre outil. |
+| `index.html` | The map. Just open it in a browser. |
+| `data/lfb_stations.csv` | The 113 fire stations (name, address, borough, GPS coordinates, active or closed), ready to use in Excel or any other tool. |
 
 ## Sources
 
-- Liste et adresses des casernes : London Fire Brigade
-- Fermetures de 2014 : *Fifth London Safety Plan*, le plan de sécurité de Londres adopté en 2013
+- Station list and addresses: London Fire Brigade
+- 2014 closures: *Fifth London Safety Plan*, adopted in 2013
+- Background map: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors
 
-## Outils
+## Tools
 
-Python et la bibliothèque folium, qui produit des cartes Leaflet (la technologie de carte interactive utilisée par de nombreux sites).
+Python and the folium library, which produces Leaflet maps (the interactive map technology used by many websites).
 
 ---
 
