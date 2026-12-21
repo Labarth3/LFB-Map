@@ -29,7 +29,7 @@ Le fichier CSV permet de réutiliser les données sans passer par la carte.
 
 ## Stack
 
-Python · pandas · folium (Leaflet)
+Python · folium (Leaflet)
 
 ---
 
