@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html>
 <head>
+    <title>London Fire Brigade fire stations</title>
+    <meta name="description" content="Map of the 113 London Fire Brigade fire stations, including the 10 closed in 2014.">
     
     <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
     <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
@@ -52,6 +54,10 @@
         
 </head>
 <body>
+    <div style="position:fixed;top:12px;left:60px;z-index:9999;background:rgba(255,255,255,.92);padding:10px 14px;border-radius:8px;box-shadow:0 1px 4px rgba(0,0,0,.25);font-family:system-ui,sans-serif;max-width:320px">
+      <div style="font-weight:700;font-size:15px">London Fire Brigade fire stations</div>
+      <div style="font-size:12px;color:#555;margin-top:3px"><span style="color:blue">&#9679;</span> 103 active stations &nbsp; <span style="color:red">&#9679;</span> 10 closed in 2014</div>
+    </div>
     
     
             <div class="folium-map" id="map_a06891ad6b6505893e4827a97f530e74" ></div>
@@ -80,14 +86,13 @@
         
     
             var tile_layer_bebdde90bbe69cf73c85ddafcd03a4fa = L.tileLayer(
-                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
                 {
   "minZoom": 0,
-  "maxZoom": 20,
-  "maxNativeZoom": 20,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
   "noWrap": false,
-  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
-  "subdomains": "abcd",
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
   "detectRetina": false,
   "tms": false,
   "opacity": 1,
@@ -2718,11 +2723,11 @@
     
             var layer_control_b1a68bb1154ca624d20acde6cabcb45b_layers = {
                 base_layers : {
-                    "cartodbpositron" : tile_layer_bebdde90bbe69cf73c85ddafcd03a4fa,
+                    "OpenStreetMap" : tile_layer_bebdde90bbe69cf73c85ddafcd03a4fa,
                 },
                 overlays :  {
-                    "Stations actives" : feature_group_c3f8b1ea7b07b22fa1b92b89ad061aac,
-                    "Stations ferm\u00e9es (2014)" : feature_group_c6d2f129c9eea366f48ac7a4cb25a822,
+                    "Active fire stations" : feature_group_c3f8b1ea7b07b22fa1b92b89ad061aac,
+                    "Stations closed in 2014" : feature_group_c6d2f129c9eea366f48ac7a4cb25a822,
                 },
             };
             let layer_control_b1a68bb1154ca624d20acde6cabcb45b = L.control.layers(
