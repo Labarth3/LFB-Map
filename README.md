@@ -1,35 +1,42 @@
-# Carte des casernes de la London Fire Brigade
+# Où sont les casernes de pompiers de Londres ?
 
-Carte interactive des **113 casernes de la London Fire Brigade** : 103 actives (en bleu) et les **10 fermées lors de la réforme de 2014** (en rouge). Chaque point affiche le nom de la caserne, son adresse et son borough.
+**En bref :** une carte interactive qui montre les **113 casernes** des pompiers de Londres (la *London Fire Brigade*, ou LFB). Les points bleus sont les 103 casernes en service. Les points rouges sont les **10 casernes fermées en 2014** pour faire des économies.
 
 **[Ouvrir la carte](https://labarth3.github.io/LFB-Map/)**
 
-Ce dépôt fait partie de mon projet [LFB Intelligence](https://github.com/Labarth3/lfb-intelligence) sur les temps de réponse de la LFB (bootcamp Data Analyst DataScientest, 2026). La version croisée avec la densité de population est dans [LFB London Density Heatmap](https://github.com/Labarth3/LFB_London_Density_Heatmap).
+## Comment lire la carte
 
-## Ce que la carte permet de voir
+- **Cliquez sur un point** pour voir le nom de la caserne, son adresse et son arrondissement.
+- **Zoomez** avec la molette ou les boutons + et −.
+- **Le panneau en haut à droite** permet d'afficher ou de masquer les casernes en service et les casernes fermées.
 
-- Le **maillage des casernes** : très dense dans Inner London, plus lâche en périphérie, ce qui explique en partie l'écart de **48 secondes** de temps de réponse entre Inner et Outer London.
-- Les **casernes fermées en 2014** (Belsize, Bow, Clerkenwell, Downham, Kingsland, Knightsbridge, Silvertown, Southwark, Westminster, Woolwich). Dans l'analyse, ces casernes affichaient de meilleurs résultats (5,2 min, 72 % sous les 6 minutes) que celles restées ouvertes (5,9 min, 62 %).
+## Pourquoi cette carte ?
 
-Les deux groupes sont des couches activables dans le panneau en haut à droite.
+Elle accompagne mon analyse des temps d'intervention des pompiers de Londres, [LFB Intelligence](https://github.com/Labarth3/lfb-intelligence). Les pompiers ont pour objectif d'arriver sur place en moins de 6 minutes, et l'analyse montre que **la distance jusqu'à la caserne la plus proche explique l'essentiel des retards**.
 
-## Contenu
+La carte rend ça visible :
 
-```
-├── index.html             Carte (Leaflet, générée avec folium)
-└── data/lfb_stations.csv  Les 113 casernes : nom, adresse, borough, latitude, longitude, statut
-```
+- **Au centre**, les casernes sont serrées les unes contre les autres.
+- **En périphérie**, elles sont plus espacées. Les camions y mettent en moyenne **48 secondes de plus** à arriver.
+- **Les casernes fermées en 2014** (Belsize, Bow, Clerkenwell, Downham, Kingsland, Knightsbridge, Silvertown, Southwark, Westminster, Woolwich) étaient pourtant parmi les plus rapides : 5,2 minutes en moyenne, contre 5,9 minutes pour celles restées ouvertes.
 
-Le fichier CSV permet de réutiliser les données sans passer par la carte.
+Pour voir les casernes superposées à la densité de population de chaque quartier, voir [LFB London Density Heatmap](https://github.com/Labarth3/LFB_London_Density_Heatmap).
+
+## Contenu du dépôt
+
+| Fichier | Contenu |
+| --- | --- |
+| `index.html` | La carte. Il suffit de l'ouvrir dans un navigateur. |
+| `data/lfb_stations.csv` | La liste des 113 casernes (nom, adresse, arrondissement, coordonnées GPS, en service ou fermée), réutilisable dans Excel ou tout autre outil. |
 
 ## Sources
 
 - Liste et adresses des casernes : London Fire Brigade
-- Fermetures 2014 : *Fifth London Safety Plan* (LFEPA)
+- Fermetures de 2014 : *Fifth London Safety Plan*, le plan de sécurité de Londres adopté en 2013
 
-## Stack
+## Outils
 
-Python · folium (Leaflet)
+Python et la bibliothèque folium, qui produit des cartes Leaflet (la technologie de carte interactive utilisée par de nombreux sites).
 
 ---
 
