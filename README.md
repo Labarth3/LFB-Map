@@ -1,5 +1,7 @@
 # Where are London's fire stations?
 
+> **Part of a larger project.** This map is one piece of [LFB Intelligence](https://github.com/Labarth3/lfb-intelligence), an analysis of 17 years of London Fire Brigade response times (data warehouse, reports and all the maps: [project website](https://labarth3.github.io/lfb-intelligence/)). It is kept here as a standalone repository so you can reuse it on its own.
+
 **In short:** an interactive map of the **113 fire stations** of the London Fire Brigade (LFB). Blue dots are the 103 active stations. Red dots are the **10 stations closed in 2014** to save money.
 
 **[Open the map](https://labarth3.github.io/LFB-Map/)**
